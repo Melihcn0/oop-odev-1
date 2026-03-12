@@ -48,6 +48,6 @@ CREATE TABLE Users (
 
 ---
 
-## 👨‍💻 Geliştirici
+## Geliştirici
 * **Adı Soyadı:** Melihcan Kaya
 * **Okul:** Çanakkale Onsekiz Mart Üniversitesi (ÇOMÜ)
